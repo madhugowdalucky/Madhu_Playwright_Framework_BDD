@@ -14,5 +14,6 @@ Feature: User Authentication tests
     Given User enter the username as "Madhu"
     Given User enter the password as "Madhu2123"
     When User click on the login button
-    But  Login should be fail   
+    But  Login should be fail 
+      
     
